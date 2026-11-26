@@ -1,0 +1,197 @@
+import type { Coupon, Product, WebsiteSettings } from '../types/store';
+
+export const HERO_BANNER_IMAGE = '/src/assets/images/hero_robux_vault_1795697650787.jpg';
+export const STARTER_PACK_IMAGE = '/src/assets/images/product_robux_starter_1795697652286.jpg';
+export const PRO_PACK_IMAGE = '/src/assets/images/product_robux_pro_1795697651799.jpg';
+export const ELITE_PACK_IMAGE = '/src/assets/images/product_robux_elite_1795697651868.jpg';
+
+export const DEFAULT_WEBSITE_SETTINGS: WebsiteSettings = {
+  siteName: 'ROBUX BD',
+  logoUrl: '',
+  faviconUrl: '',
+  heroTitle: 'Instant Robux Top-Up for Bangladesh Gamers',
+  heroSubtitle:
+    'Verified digital Robux packs priced transparently in Bangladeshi Taka (BDT ৳). Pay securely with bKash, Nagad, or Rocket and track every order live.',
+  heroBannerUrl: HERO_BANNER_IMAGE,
+  heroCtaText: 'Browse Robux Packs',
+  announcementText: 'Fast delivery via Roblox Gamepass or Group Payout · Support 10 AM – 12 AM BST',
+  backgroundColor: '#08090d',
+  primaryColor: '#6366f1',
+  secondaryColor: '#8b5cf6',
+  contactEmail: 'support@robuxbd.store',
+  contactPhone: '+880 1700-000000',
+  contactWhatsapp: '+880 1700-000000',
+  contactAddress: 'Banani, Dhaka 1213, Bangladesh',
+  bkashNumber: '01700-000001 (Personal Send Money)',
+  nagadNumber: '01800-000002 (Personal Send Money)',
+  rocketNumber: '01900-000003-4 (Personal Send Money)',
+  socialFacebook: 'https://facebook.com',
+  socialDiscord: 'https://discord.com',
+  socialYoutube: 'https://youtube.com',
+  footerText: 'ROBUX BD — Independent digital gaming marketplace serving Bangladesh. Not affiliated with Roblox Corporation.',
+  faqs: [
+    {
+      question: 'How fast is Robux delivery after payment?',
+      answer:
+        'Once you submit your bKash, Nagad, or Rocket Transaction ID, our verification team approves payments within 5–15 minutes during active hours (10 AM – 12 AM BST).',
+    },
+    {
+      question: 'Do I need to share my Roblox password?',
+      answer:
+        'Never. We only ask for your public Roblox Username and deliver Robux safely via Gamepass / Please Donate method or verified payout.',
+    },
+    {
+      question: 'Which Bangladeshi payment methods are accepted?',
+      answer:
+        'We accept bKash, Nagad, and Rocket. Every payment submission is manually verified against your Transaction ID before the order moves to Processing.',
+    },
+    {
+      question: 'Are Gamepass 30% Roblox fees covered?',
+      answer:
+        'Yes. Check each package description for exact net vs. covered payout details before confirming your checkout.',
+    },
+  ],
+  reviews: [
+    {
+      author: 'Rafiqul Islam',
+      robloxHandle: 'DhakaBlox_99',
+      rating: 5,
+      comment: 'Ordered 1000 Robux via bKash and received verification in under 10 minutes. Clean tracking page.',
+      verifiedPack: '1000 Robux Pack',
+    },
+    {
+      author: 'Nafisa Tasnim',
+      robloxHandle: 'NafisaPlaysBD',
+      rating: 5,
+      comment: 'Best BDT rates I have found with Nagad support. No password needed, super smooth.',
+      verifiedPack: '500 Robux Pack',
+    },
+    {
+      author: 'Tahmid Hasan',
+      robloxHandle: 'Tahmid_YT',
+      rating: 5,
+      comment: 'Used Rocket for the 270 Robux deal. Admin updated the status clearly from Paid to Completed.',
+      verifiedPack: '270 Robux Pack',
+    },
+  ],
+  maintenanceMode: false,
+  maintenanceMessage:
+    'We are performing scheduled vault maintenance and updating Robux stock. Orders already in progress remain safe.',
+  initialized: false,
+};
+
+export const INITIAL_SEED_PRODUCTS: Omit<Product, 'createdAt' | 'updatedAt'>[] = [
+  {
+    id: 'pack-100-robux',
+    name: '100 Robux',
+    robuxAmount: 100,
+    imageUrl: STARTER_PACK_IMAGE,
+    originalPrice: 140,
+    discountPrice: 120,
+    description: 'Essential starter Robux pack for avatar accessories and game passes. Fast bKash, Nagad & Rocket delivery.',
+    stockStatus: 'in_stock',
+    stockCount: 450,
+    category: 'Standard',
+    isFeatured: true,
+    isActive: true,
+    salesCount: 312,
+  },
+  {
+    id: 'pack-270-robux',
+    name: '270 Robux',
+    robuxAmount: 270,
+    imageUrl: STARTER_PACK_IMAGE,
+    originalPrice: 250,
+    discountPrice: 200,
+    description: 'Popular mid-tier top-up ideal for gamepasses and VIP servers across top Roblox experiences.',
+    stockStatus: 'in_stock',
+    stockCount: 380,
+    category: 'Best Seller',
+    isFeatured: true,
+    isActive: true,
+    salesCount: 684,
+  },
+  {
+    id: 'pack-500-robux',
+    name: '500 Robux',
+    robuxAmount: 500,
+    imageUrl: PRO_PACK_IMAGE,
+    originalPrice: 520,
+    discountPrice: 450,
+    description: 'Best-selling Bangladesh gamer bundle with priority queue verification and lower per-Robux BDT rate.',
+    stockStatus: 'in_stock',
+    stockCount: 240,
+    category: 'Best Seller',
+    isFeatured: true,
+    isActive: true,
+    salesCount: 540,
+  },
+  {
+    id: 'pack-1000-robux',
+    name: '1000 Robux',
+    robuxAmount: 1000,
+    imageUrl: PRO_PACK_IMAGE,
+    originalPrice: 960,
+    discountPrice: 850,
+    description: 'High-value 1,000 Robux vault pack for serious players, creators, and UGC outfit builders.',
+    stockStatus: 'in_stock',
+    stockCount: 160,
+    category: 'Special Offer',
+    isFeatured: true,
+    isActive: true,
+    salesCount: 418,
+  },
+  {
+    id: 'pack-2000-robux',
+    name: '2000 Robux',
+    robuxAmount: 2000,
+    imageUrl: ELITE_PACK_IMAGE,
+    originalPrice: 1850,
+    discountPrice: 1650,
+    description: 'Bulk creator vault with dedicated admin verification and bonus savings in BDT.',
+    stockStatus: 'in_stock',
+    stockCount: 95,
+    category: 'Bulk Vault',
+    isFeatured: false,
+    isActive: true,
+    salesCount: 175,
+  },
+  {
+    id: 'pack-4500-robux',
+    name: '4500 Robux',
+    robuxAmount: 4500,
+    imageUrl: ELITE_PACK_IMAGE,
+    originalPrice: 4100,
+    discountPrice: 3600,
+    description: 'Maximum treasury chest for clan leaders, studios, and heavy collectors across Bangladesh.',
+    stockStatus: 'low_stock',
+    stockCount: 25,
+    category: 'Special Offer',
+    isFeatured: false,
+    isActive: true,
+    salesCount: 89,
+  },
+];
+
+export const INITIAL_SEED_COUPONS: Omit<Coupon, 'createdAt' | 'updatedAt'>[] = [
+  {
+    id: 'WELCOME10',
+    code: 'WELCOME10',
+    discountPercent: 10,
+    maxDiscount: 150,
+    minOrderAmount: 200,
+    expiresAt: '2027-12-31',
+    isActive: true,
+    usageCount: 0,
+  },
+  {
+    id: 'BDGAMER5',
+    code: 'BDGAMER5',
+    discountPercent: 5,
+    maxDiscount: 100,
+    minOrderAmount: 100,
+    expiresAt: '2027-12-31',
+    isActive: true,
+    usageCount: 0,
+  },
+];

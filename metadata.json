@@ -1,0 +1,6 @@
+{
+  "name": "ROBUX BD",
+  "description": "Bangladesh's premier Roblox Robux digital store with bKash, Nagad, and Rocket payments, order tracking, and full admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
